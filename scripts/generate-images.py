@@ -26,10 +26,23 @@ def place(artwork, name, x, y, width, height):
     return layer
 
 
+def project_brick_face(brick):
+    for element in brick.iter():
+        if element.get("fill") == "#fdec4e":
+            element.set("fill", "#ffeb3b")
+    for circle in brick.iter(f"{{{SVG}}}circle"):
+        x, y = circle.get("cx"), circle.get("cy")
+        circle.set("transform", f"translate({x} {y}) matrix(.858 .452 -.479 .876 0 0) translate(-{x} -{y})")
+    for text in brick.iter(f"{{{SVG}}}text"):
+        x, y = text.get("x"), text.get("y")
+        text.set("transform", f"translate({x} {y}) matrix(.858 .452 -.479 .876 0 0) translate(-{x} -{y})")
+
+
 def square_icon(show_labels):
     artwork = ET.Element(f"{{{SVG}}}svg", width="512", height="512", viewBox="0 0 512 512")
     ET.SubElement(artwork, f"{{{SVG}}}rect", width="512", height="512", fill="#ffeb3b")
     brick = place(artwork, "brick.svg", 40, 54, 432, 404)
+    project_brick_face(brick)
     if not show_labels:
         for group in list(brick):
             if group.find(f"{{{SVG}}}text") is not None:
@@ -51,7 +64,8 @@ def generate():
     place(social, "title-history.svg", 70, 217, 570, 106)
     place(social, "title-day.svg", 70, 340, 253, 102)
     place(social, "title-year.svg", 338, 335, 320, 109)
-    place(social, "brick.svg", 680, 100, 450, 421)
+    brick = place(social, "brick.svg", 680, 100, 450, 421)
+    project_brick_face(brick)
     date = ET.SubElement(social, f"{{{SVG}}}text", {
         "x": "70", "y": "521", "fill": "#202a32", "font-family": "Helvetica, Arial, sans-serif",
         "font-size": "36", "font-weight": "bold",
