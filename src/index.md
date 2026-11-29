@@ -4,13 +4,13 @@ layout: page.html
 
 Design History Day celebrates [design histories](https://govuk-design-history.x-govuk.org/introduction/) and encourages more people to write them.
 
-It’s held on the last Friday before the Christmas break: a chance to reflect on and document the work you’ve done in recent months.
+It’s held on the last Friday before the winter break: a chance to reflect on and document the work you’ve done in recent months.
 
 ---
 
 ## Get involved
 
-If you haven’t set up a design history site yet, use the [design history template](https://govuk-design-history.x-govuk.org) to get started.
+If you haven’t set up a design history site yet, use the [design history templates](https://govuk-design-history.x-govuk.org/using-markdown-and-the-templates/) to get started – available for both the GOV.UK and NHS brands.
 
 Write about some recent design work. A short post about one design decision is often best. Include what you learned from user research and anything you’d like your team to remember.
 
