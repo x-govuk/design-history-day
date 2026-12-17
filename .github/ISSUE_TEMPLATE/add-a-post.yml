@@ -1,13 +1,7 @@
 name: Add a design history post
 description: Suggest a post to add to Design History Day
-title: "Add a design history post"
+title: "(Replace this with the title of your post)"
 body:
-  - type: input
-    id: post-title
-    attributes:
-      label: Post title
-    validations:
-      required: true
   - type: input
     id: post-url
     attributes:
