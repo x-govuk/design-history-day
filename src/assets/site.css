@@ -160,6 +160,10 @@ h1 {
   margin-block-start: 0.75em;
 }
 
+.content > ul + p {
+  margin-block-start: 1.5em;
+}
+
 .content > ul {
   margin-block-start: 0.75rem;
   padding-inline-start: 0;
