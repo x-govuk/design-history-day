@@ -24,6 +24,12 @@ We'll add links here as design histories are published.
   NHS Digital Prevention Services
 - [Contributing to NHS England’s consultation on clinical safety standards](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/clinical-safety-standards-consultation/)
   NHS Digital Prevention Services
+- [Tightening the strategy of Personalised Prevention Services](https://design-history.prevention-services.nhs.uk/personalised-prevention/2026/12/tightening-strategy/)
+  NHS Personalised Prevention Services
+- [Selecting a record from a set of duplicates](https://design-history.prevention-services.nhs.uk/check-childrens-vaccination-history/2026/12/selecting-a-record-from-a-set-of-duplicates/)
+  NHS Check children’s vaccination history
+- [How we analysed children’s MMR vaccination records](https://design-history.prevention-services.nhs.uk/check-childrens-vaccination-history/2026/12/analysing-childrens-mmr-vaccination-records/)
+  NHS Check children’s vaccination history
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
