@@ -22,6 +22,8 @@ We'll add links here as design histories are published.
   NHS Talking Therapies
 - [DPSP website, the story so far](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/website-story-so-far/)
   NHS Digital Prevention Services
+- [Contributing to NHS England’s consultation on clinical safety standards](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/clinical-safety-standards-consultation/)
+  NHS Digital Prevention Services
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
