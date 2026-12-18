@@ -38,6 +38,14 @@ We'll add links here as design histories are published.
   NHS Check children’s vaccination history
 - [Supporting users through change](https://design-history.nhsapp.service.nhs.uk/navigation/2026/12/supporting-users-through-change/)
   NHS App
+- [Improving the maternity pilot - uploads, phone numbers and increased uptake](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/12/improving-the-maternity-pilot/)
+  NHS Record a vaccination
+- [What we learned about rebooking appointments](https://design-history.prevention-services.nhs.uk/cohort-to-clinic/2026/12/individual-rebookings/)
+  NHS Cohort to clinic
+- [Showing mentor training details in the admin console](https://teacher-cpd.design-history.education.gov.uk/ecf-v2/showing-mentor-training-details-in-admin-console/)
+  Department for Education Register early career teachers
+- [Redesigning how we share mentor information with training providers](https://teacher-cpd.design-history.education.gov.uk/ecf-v2/redesigning-how-we-share-mentor-information-with-training-providers/)
+  Department for Education Register early career teachers
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
