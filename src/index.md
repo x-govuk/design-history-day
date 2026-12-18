@@ -56,6 +56,14 @@ We'll add links here as design histories are published.
   NHS Book a vaccination
 - [What is a service, anyway?](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/engineering-metrics-dpsp-3/)
   NHS Digital Prevention Services
+- [The problem with depleting batches](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/12/depleting-batches/)
+  NHS Record a vaccination
+- [Exploring how national and local teams can work together on prevention](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/exploring-how-national-and-local-teams-can-work-together-on-prevention/)
+  NHS Digital Prevention Services
+- [Making the NHS app feel like one service](https://design-history.prevention-services.nhs.uk/pita-community/2026/12/making-the-nhs-app-feel-like-one-service/)
+  NHS Prevention in the app community
+- [Enabling sharing as one Rubie team](https://design-history.prevention-services.nhs.uk/breast-screening-pathway/2026/12/enabling-sharing-as-one-rubie-team/)
+  NHS Breast screening pathway
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
