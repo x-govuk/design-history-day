@@ -42,10 +42,14 @@ We'll add links here as design histories are published.
   NHS Record a vaccination
 - [What we learned about rebooking appointments](https://design-history.prevention-services.nhs.uk/cohort-to-clinic/2026/12/individual-rebookings/)
   NHS Cohort to clinic
+- [‘Like a box not open’: showing parents their child’s real vaccination record](https://design-history.prevention-services.nhs.uk/check-childrens-vaccination-history/2026/12/showing-parents-their-childs-real-vaccination-record/)
+  NHS Check children’s vaccination history
 - [Showing mentor training details in the admin console](https://teacher-cpd.design-history.education.gov.uk/ecf-v2/showing-mentor-training-details-in-admin-console/)
   Department for Education Register early career teachers
 - [Redesigning how we share mentor information with training providers](https://teacher-cpd.design-history.education.gov.uk/ecf-v2/redesigning-how-we-share-mentor-information-with-training-providers/)
   Department for Education Register early career teachers
+- [Our first arbitration journey](https://design-history.prevention-services.nhs.uk/manage-breast-screening/2026/12/our-first-arbitration-journey/)
+  NHS Manage breast screening
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
