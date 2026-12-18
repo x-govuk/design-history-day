@@ -90,6 +90,10 @@ We'll add links here as design histories are published.
   NHS app
 - [Improving how we resolve duplicate accounts](https://design-histories.education.gov.uk/apply-for-teacher-training/improving-duplicate-accounts)
   Department for Education Apply for teacher training
+- [Using content components for patient messaging](https://design-history.prevention-services.nhs.uk/screening/2026/12/using-content-components-for-patient-messaging/)
+  NHS screening
+- [Health questions in the parents’ clinic booking journey](https://design-history.prevention-services.nhs.uk/manage-vaccinations-in-schools/2026/12/health-questions-in-clinic-booking/)
+  NHS Manage vaccinations in schools
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
