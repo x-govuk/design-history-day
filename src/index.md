@@ -76,6 +76,12 @@ We'll add links here as design histories are published.
   NHS Record a vaccination
 - [Opting-out of age-based messaging](https://design-history.prevention-services.nhs.uk/age-related-messaging/2026/12/our-opt-out-journey/)
   NHS Age-related messaging
+- [Undertaking a beta service assessment](https://design-history.prevention-services.nhs.uk/vaccinations-in-the-app/2026/12/undertaking-a-service-assessment/)
+  NHS Check and book vaccinations
+- [Why we stopped working on a calendar style interface](https://design-history.prevention-services.nhs.uk/manage-your-appointments/2026/12/something-we-tried-that-did-not-work/)
+  NHS Manage your appointments
+- [Warning users about sensitive information](https://design-history.nhsapp.service.nhs.uk/navigation/2026/10/warning-users-about-sensitive-information/)
+  NHS app
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
