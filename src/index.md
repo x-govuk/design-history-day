@@ -68,6 +68,8 @@ We'll add links here as design histories are published.
   NHS Manage breast screening
 - [Exploring whether the native NHS app needs a tab bar](https://design-history.nhsapp.service.nhs.uk/native/2026/12/tab-bar/)
   NHS App
+- [Our approach to assuring work in a live environment](https://design-history.nhsapp.service.nhs.uk/ucd-ops/2026/12/design-assurance-reviews/)
+  NHS App
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
