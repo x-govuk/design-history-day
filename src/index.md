@@ -64,6 +64,10 @@ We'll add links here as design histories are published.
   NHS Prevention in the app community
 - [Enabling sharing as one Rubie team](https://design-history.prevention-services.nhs.uk/breast-screening-pathway/2026/12/enabling-sharing-as-one-rubie-team/)
   NHS Breast screening pathway
+- [Updating our naming conventions](https://design-history.prevention-services.nhs.uk/manage-breast-screening/2026/12/updating-our-naming-conventions/)
+  NHS Manage breast screening
+- [Exploring whether the native NHS app needs a tab bar](https://design-history.nhsapp.service.nhs.uk/native/2026/12/tab-bar/)
+  NHS App
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
