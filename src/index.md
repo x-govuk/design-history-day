@@ -20,6 +20,8 @@ We'll add links here as design histories are published.
   Gambling Harms Prevention Digital team at Department of Health and Social Care
 - [Increasing referrals to NHS Talking Therapies in West Yorkshire](https://design-history.prevention-services.nhs.uk/talking-therapies/2026/12/increasing-referrals-to-nhs-talking-therapies-in-west-yorkshire/)
   NHS Talking Therapies
+- [DPSP website, the story so far](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/website-story-so-far/)
+  NHS Digital Prevention Services
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
