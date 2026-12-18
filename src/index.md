@@ -88,6 +88,8 @@ We'll add links here as design histories are published.
   NHS app
 - [Showing users around the native NHS app](https://design-history.nhsapp.service.nhs.uk/native/2026/12/native-onboarding/)
   NHS app
+- [Improving how we resolve duplicate accounts](https://design-histories.education.gov.uk/apply-for-teacher-training/improving-duplicate-accounts)
+  Department for Education Apply for teacher training
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
