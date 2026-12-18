@@ -50,6 +50,12 @@ We'll add links here as design histories are published.
   Department for Education Register early career teachers
 - [Our first arbitration journey](https://design-history.prevention-services.nhs.uk/manage-breast-screening/2026/12/our-first-arbitration-journey/)
   NHS Manage breast screening
+- [RSV and COVID-19 co-administration](https://design-history.prevention-services.nhs.uk/book-a-vaccination/2026/12/rsv-covid-co-administration/)
+  NHS Book a vaccination
+- [Creating the MenB vaccine booking service](https://design-history.prevention-services.nhs.uk/book-a-vaccination/2026/12/creating-the-menb-booking-service/)
+  NHS Book a vaccination
+- [What is a service, anyway?](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/engineering-metrics-dpsp-3/)
+  NHS Digital Prevention Services
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
