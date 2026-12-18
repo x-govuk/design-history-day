@@ -72,6 +72,10 @@ We'll add links here as design histories are published.
   NHS App
 - [The journey of implementing joint bookings](https://design-history.prevention-services.nhs.uk/book-a-vaccination/2026/12/journey-of-joint-bookings/)
   NHS Book a vaccination
+- [Iterating our vacination clinics prototype](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/12/iterating-our-vacination-clinics-prototype/)
+  NHS Record a vaccination
+- [Opting-out of age-based messaging](https://design-history.prevention-services.nhs.uk/age-related-messaging/2026/12/our-opt-out-journey/)
+  NHS Age-related messaging
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
