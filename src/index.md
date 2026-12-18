@@ -70,6 +70,8 @@ We'll add links here as design histories are published.
   NHS App
 - [Our approach to assuring work in a live environment](https://design-history.nhsapp.service.nhs.uk/ucd-ops/2026/12/design-assurance-reviews/)
   NHS App
+- [The journey of implementing joint bookings](https://design-history.prevention-services.nhs.uk/book-a-vaccination/2026/12/journey-of-joint-bookings/)
+  NHS Book a vaccination
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
