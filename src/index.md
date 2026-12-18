@@ -82,6 +82,12 @@ We'll add links here as design histories are published.
   NHS Manage your appointments
 - [Warning users about sensitive information](https://design-history.nhsapp.service.nhs.uk/navigation/2026/10/warning-users-about-sensitive-information/)
   NHS app
+- [Adjusting standard patterns to better suit our users](https://design-history.prevention-services.nhs.uk/manage-breast-screening/2026/12/adjusting-standard-patterns-to-better-suit-our-users/)
+  NHS Manage breast screening
+- [Raising the NHS app’s minimum operating system requirements](https://design-history.nhsapp.service.nhs.uk/ucd-ops/2026/12/minimum-operating-system/)
+  NHS app
+- [Showing users around the native NHS app](https://design-history.nhsapp.service.nhs.uk/native/2026/12/native-onboarding/)
+  NHS app
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
