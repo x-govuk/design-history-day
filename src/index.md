@@ -2,11 +2,11 @@
 layout: page.html
 ---
 
-Today is Design History Day, a day to celebrate [design histories](https://govuk-design-history.x-govuk.org/introduction/) and write your own. 
+Design History Day was on 18 December, a day to celebrate [design histories](https://govuk-design-history.x-govuk.org/introduction/) and write your own.
 
-Take some time to reflect on the design work you’ve done in recent months. A short post about one design decision is often best. Include what you learned from user research and anything you’d like your team to remember.
+People were encouraged to reflect on their recent design work and write a short post about a design decision, including what they learned from user research and anything they wanted their team to remember.
 
-Anyone who publishes a post today gets a free sticker, delivered in time for Christmas.
+Design History Day will return in December 2027.
 
 ---
 
