@@ -30,6 +30,10 @@ We'll add links here as design histories are published.
   NHS Check children’s vaccination history
 - [How we analysed children’s MMR vaccination records](https://design-history.prevention-services.nhs.uk/check-childrens-vaccination-history/2026/12/analysing-childrens-mmr-vaccination-records/)
   NHS Check children’s vaccination history
+- [Helping users confirm their identity in the native NHS App](https://design-history.nhsapp.service.nhs.uk/native/2026/12/confirming-your-identity-native/)
+  NHS App
+- [Expander component for the NHS App](https://design-history.nhsapp.service.nhs.uk/design-system/2026/12/expander-component/)
+  NHS App
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
