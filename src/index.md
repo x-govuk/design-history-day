@@ -31,13 +31,13 @@ We'll add links here as design histories are published.
 - [How we analysed children’s MMR vaccination records](https://design-history.prevention-services.nhs.uk/check-childrens-vaccination-history/2026/12/analysing-childrens-mmr-vaccination-records/)
   NHS Check children’s vaccination history
 - [Helping users confirm their identity in the native NHS App](https://design-history.nhsapp.service.nhs.uk/native/2026/12/confirming-your-identity-native/)
-  NHS App
+  NHS app
 - [Expander component for the NHS App](https://design-history.nhsapp.service.nhs.uk/design-system/2026/12/expander-component/)
-  NHS App
+  NHS app
 - [Language matters: how we talk about children’s vaccination records](https://design-history.prevention-services.nhs.uk/check-childrens-vaccination-history/2026/12/language-matters-how-we-talk-about-childrens-vaccination-records/)
   NHS Check children’s vaccination history
 - [Supporting users through change](https://design-history.nhsapp.service.nhs.uk/navigation/2026/12/supporting-users-through-change/)
-  NHS App
+  NHS app
 - [Improving the maternity pilot - uploads, phone numbers and increased uptake](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/12/improving-the-maternity-pilot/)
   NHS Record a vaccination
 - [What we learned about rebooking appointments](https://design-history.prevention-services.nhs.uk/cohort-to-clinic/2026/12/individual-rebookings/)
@@ -67,9 +67,9 @@ We'll add links here as design histories are published.
 - [Updating our naming conventions](https://design-history.prevention-services.nhs.uk/manage-breast-screening/2026/12/updating-our-naming-conventions/)
   NHS Manage breast screening
 - [Exploring whether the native NHS app needs a tab bar](https://design-history.nhsapp.service.nhs.uk/native/2026/12/tab-bar/)
-  NHS App
+  NHS app
 - [Our approach to assuring work in a live environment](https://design-history.nhsapp.service.nhs.uk/ucd-ops/2026/12/design-assurance-reviews/)
-  NHS App
+  NHS app
 - [The journey of implementing joint bookings](https://design-history.prevention-services.nhs.uk/book-a-vaccination/2026/12/journey-of-joint-bookings/)
   NHS Book a vaccination
 - [Iterating our vacination clinics prototype](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/12/iterating-our-vacination-clinics-prototype/)
