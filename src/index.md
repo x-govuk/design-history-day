@@ -16,6 +16,8 @@ We'll add links here as design histories are published.
 
 - [Inclusion and accessibility in Digital screening and the wider NHS England](https://design-history.prevention-services.nhs.uk/inclusion-team/12/inclusion-and-accessibility-in-digital-screening/)
   NHS screening inclusion team
+- [Understanding the needs of people affected by someone else's gambling](https://digitalhealth.blog.gov.uk/2026/12/17/understanding-the-needs-of-people-affected-by-someone-elses-gambling/)
+  Gambling Harms Prevention Digital team at Department of Health and Social Care
 
 
 If you’ve published a post not listed above, [let us know](https://github.com/x-govuk/design-history-day/issues/new?template=add-a-post.yml).
