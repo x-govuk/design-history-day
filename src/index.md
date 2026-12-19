@@ -12,8 +12,6 @@ Design History Day will return in December 2027.
 
 ## Posts from the day
 
-We'll add links here as design histories are published.
-
 - [Inclusion and accessibility in Digital screening and the wider NHS England](https://design-history.prevention-services.nhs.uk/inclusion-team/12/inclusion-and-accessibility-in-digital-screening/)
   NHS screening inclusion team
 - [Understanding the needs of people affected by someone else's gambling](https://digitalhealth.blog.gov.uk/2026/12/17/understanding-the-needs-of-people-affected-by-someone-elses-gambling/)
