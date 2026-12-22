@@ -36,6 +36,8 @@ Design History Day will return in December 2027.
   NHS Check children’s vaccination history
 - [Supporting users through change](https://design-history.nhsapp.service.nhs.uk/navigation/2026/12/supporting-users-through-change/)
   NHS app
+- [How do you describe using an app on a website?](https://design-history.nhsapp.service.nhs.uk/navigation/2026/2026/12/how-do-you-describe-using-and-app-on-a-website/)
+  NHS app
 - [Improving the maternity pilot - uploads, phone numbers and increased uptake](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/12/improving-the-maternity-pilot/)
   NHS Record a vaccination
 - [What we learned about rebooking appointments](https://design-history.prevention-services.nhs.uk/cohort-to-clinic/2026/12/individual-rebookings/)
